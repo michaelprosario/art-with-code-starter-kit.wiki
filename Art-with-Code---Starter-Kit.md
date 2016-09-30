@@ -10,4 +10,4 @@ Hope the following examples help you get started with building 2D/3D graphics wi
 
 Other cool resources:
  * http://fabricjs.com/
-
+ * http://paperjs.org/
